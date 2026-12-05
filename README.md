@@ -19,6 +19,9 @@ SAAB SIRS 1600 FMCW radar and measures how added receiver noise changes their de
 
 ![Test macro-F1 of four models under added noise: trained on clean data (blue) vs trained with noise (orange)](docs/figures/noise_training.png)
 
+> **Notebook walkthroughs (in Turkish):** [`docs/guides/`](docs/guides/) explains every notebook cell by cell:
+> what each cell does, why, and what its output shows.
+
 ---
 
 ## Contents
@@ -246,7 +249,9 @@ Turkish). The MSTAR images are not included; they have to be obtained separately
 .
 ├── README.md
 ├── requirements.txt
-├── docs/figures/              figures used in this README (taken from the notebook outputs)
+├── docs/
+│   ├── figures/               figures used in this README and the guides (from the notebook outputs)
+│   └── guides/                cell-by-cell walkthroughs of the four notebooks (Turkish)
 ├── fmcw/                      main study: SAAB 77 GHz FMCW radar
 │   ├── radar_utils.py         signal processing: spectra, features, noise, recording split
 │   ├── radar_models.py        model architectures and registry
