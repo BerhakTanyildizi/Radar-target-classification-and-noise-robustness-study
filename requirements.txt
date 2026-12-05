@@ -1,0 +1,10 @@
+# Tested with Python 3.11 on Linux. For GPU training install the CUDA build of PyTorch
+# that matches your driver (see https://pytorch.org/get-started/locally/).
+numpy==2.4.6
+pandas==3.0.5
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.0
+torch==2.6.0
+pillow==12.3.0         # only for the MSTAR notebooks (reading JPEG images)
+ipykernel==7.3.0

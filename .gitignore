@@ -1,0 +1,23 @@
+# Personal working notes (kept locally, not part of the repository)
+/memory.md
+/SAAB_Veri_Seti_Rehberi.md
+/YMU425_Radar_Veri_Arastirmasi_ve_Yol_Haritasi.md
+
+# Datasets: download them separately (see README)
+/data/
+/mstar/MSTAR_TargetData/
+
+# Superseded notebook version
+/fmcw/archive/
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
